@@ -1,1 +1,1 @@
-Welcome to the Titan-Framework wiki!
+Silence is golden
